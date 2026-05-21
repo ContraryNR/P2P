@@ -1,0 +1,3 @@
+[submodule "thirdparty/libdatachannel"]
+	path = thirdparty/libdatachannel
+	url = https://github.com/paullouisageneau/libdatachannel.git
